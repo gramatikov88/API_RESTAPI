@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REST API Демо - Ученици</title>
+    <meta name="description" content="Демонстрация на връзка с REST API използвайки HTML, CSS и JavaScript.">
+
+    <!-- Google Fonts: Интерфейсен шрифт -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Анимации за фон -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    <!---->
+    <main class="container">
+        <header class="app-header">
+            <h1>Ученически Портал</h1>
+            <p>Демонстрация на връзка между клиентска част (Frontend) и сървър (REST API)</p>
+            <button id="loadBtn" class="btn">
+                <span class="btn-text">Зареди данни от API</span>
+                <span class="loader" id="btnLoader" style="display: none;"></span>
+            </button>
+        </header>
+
+        <!-- Тук JavaScript ще инжектира картите с ученици -->
+        <section id="studentsContainer" class="students-grid">
+            <div class="empty-state">
+                <p>Няма заредени данни.</p>
+                <p>Натисни бутона по-горе за връзка с API.</p>
+            </div>
+        </section>
+
+        <!-- Информационен панел за процеса на свързване -->
+        <section id="apiStatus" class="api-status">
+            <h3>API Статус: <span id="statusIndicator">Чакане на заявка...</span></h3>
+            <pre id="apiResponse">/* Данните от сървъра ще се покажат тук в суров JSON формат */</pre>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
